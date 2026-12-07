@@ -1,0 +1,16 @@
+{
+    "NovoUsuario":{
+        "NomeCompleto":"Ana Clara",
+        "Email":"operador_novo@stockflow.com",
+        "PerfilAcesso":"Operador",
+        "Senha":"TstIA!",
+        "ConfirmarSenha":"TstIA!"       
+    },
+    "UsuarioExistente":{
+        "NomeCompleto":"Ana Frida",
+        "Email":"operador@stockflow.com",
+        "PerfilAcesso":"Operador",
+        "Senha":"Tst1a#",
+        "ConfirmarSenha":"Tst1a#"      
+    }
+}

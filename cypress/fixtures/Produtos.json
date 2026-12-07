@@ -1,0 +1,23 @@
+{
+    "Produto1":{
+        "NomeProduto": "Teclado sem fio",
+        "Codigo_SKU": "TEC-001",
+        "Categoria": "Informática",
+        "Fornecedor": "Logitech Brasil LTDA",
+        "QtdeInicial":"3",
+        "EstoqueMinimo":"5",
+        "PrecoUnitario":"50.00",
+        "Localizacao":"Corredor A - Prateleira 1"
+    },
+    "Produto2":{
+        "NomeProduto": "Carregador portátil",
+        "Codigo_SKU": "TEC-002",
+        "Categoria": "Informática",
+        "Fornecedor": "Multilaser Eletrônicos LTDA",
+        "QtdeInicial":"5",
+        "EstoqueMinimo":"1",
+        "PrecoUnitario":"120.00",
+        "Localizacao":"Corredor B - Prateleira 2"
+    }
+
+}

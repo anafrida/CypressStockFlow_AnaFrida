@@ -1,0 +1,11 @@
+{
+    "LoginValido":{
+        "Email":"admin@stockflow.com",
+        "Senha":"123456"
+    },
+
+    "LoginInvalido":{
+        "Email":"email_invalido@stockflow.com",
+        "Senha":"123457"
+    } 
+}
